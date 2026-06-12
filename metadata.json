@@ -1,0 +1,6 @@
+{
+  "name": "ArcMate",
+  "description": "نظام أرشفة وإدارة المستندات والملفات للمؤسسات والشركات، يمنع تصوير الشاشة ويحتوي على علامات مائية وتأمين كامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

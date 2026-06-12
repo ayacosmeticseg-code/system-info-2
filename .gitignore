@@ -1,0 +1,21 @@
+# Android build outputs and caches
+.gradle/
+build/
+app/build/
+.captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+local.properties
+
+# Log files
+*.log
+
+# Keystores (sensitive files)
+*.jks
+*.keystore
+debug.keystore
+
+# Build outputs
+.build-outputs/
